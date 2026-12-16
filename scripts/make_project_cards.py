@@ -59,7 +59,7 @@ def draw_window(draw: ImageDraw.ImageDraw, title: str) -> None:
 def card(title: str, blurb: str, visibility: str, tag: str, index: int, total: int) -> Image.Image:
     img = Image.new("RGB", (W, H), BG)
     draw = ImageDraw.Draw(img)
-    draw_window(draw, "prashant@github: ~ $ ./projects.sh")
+    draw_window(draw, "ri@github: ~ $ ./projects.sh")
 
     y = 140
     draw.text((72, y), f"[{index}/{total}]", fill=GOLD, font=font(28, bold=True))
@@ -71,7 +71,7 @@ def card(title: str, blurb: str, visibility: str, tag: str, index: int, total: i
     badge = f"#{tag}  ·  {visibility}"
     draw.text((72, y), badge, fill=GREEN, font=font(26))
 
-    prompt = "prashant@github:~$ "
+    prompt = "ri@github:~$ "
     draw.text((72, H - 100), prompt, fill=MUTED, font=font(26))
     tw = draw.textlength(prompt, font=font(26))
     draw.rectangle((72 + tw, H - 118, 72 + tw + 16, H - 88), fill=TEXT)
@@ -81,7 +81,7 @@ def card(title: str, blurb: str, visibility: str, tag: str, index: int, total: i
 def title_frame(heading: str, sub: str) -> Image.Image:
     img = Image.new("RGB", (W, H), BG)
     draw = ImageDraw.Draw(img)
-    draw_window(draw, "prashant@github: ~ $ ./projects.sh")
+    draw_window(draw, "ri@github: ~ $ ./projects.sh")
     draw.text((W // 2, H // 2 - 30), heading, fill=CYAN, font=font(52, bold=True), anchor="mm")
     draw.text((W // 2, H // 2 + 40), sub, fill=TEXT, font=font(30), anchor="mm")
     return img
@@ -103,7 +103,7 @@ def main() -> None:
         im.save(FRAMES / f"{i:02d}-{slug}.png")
         print("wrote", title)
 
-    outro = title_frame("done.", "prashant@github:~$ _")
+    outro = title_frame("done.", "ri@github:~$ _")
     outro.save(FRAMES / "99-outro.png")
     outro.save(OUT / "outro.png")
     print(f"cards -> {OUT}")

@@ -1,6 +1,6 @@
 # Haris Portfolio 1.0 · Web Portfolio
 
-**Category:** Web Portfolio · **Built by:** [Autoany](mailto:hello@autoany.io) · **Profile:** [prashant-dev83](https://github.com/prashant-dev83)
+**Category:** Web Portfolio · **Built by:** [Autoany](mailto:hello@autoany.io) · **Profile:** [ri-autoanyio](https://github.com/ri-autoanyio)
 
 Cinematic portfolio for **Muhammad Haris** — Forward Deployed Engineer & AI Consultant — in one narrated take.
 
@@ -12,7 +12,7 @@ Cinematic portfolio for **Muhammad Haris** — Forward Deployed Engineer & AI Co
 
 Full walkthrough (site site on GitHub Pages):
 
-https://prashant-dev83.github.io/prashant-dev83/web-portfolio/
+https://ri-autoanyio.github.io/ri-autoanyio/web-portfolio/
 
 ---
 
@@ -35,4 +35,4 @@ https://prashant-dev83.github.io/prashant-dev83/web-portfolio/
 
 Contact **Autoany** · [hello@autoany.io](mailto:hello@autoany.io)
 
-← [Back to profile](https://github.com/prashant-dev83)
+← [Back to profile](https://github.com/ri-autoanyio)

@@ -16,16 +16,16 @@ import textwrap
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "..", "info-card.svg")
 
-PROMPT = "prashant@github"
+PROMPT = "ri@github"
 INFO = [
-    ("Name", "Prashant Tilwani"),
+    ("Name", "Rishi Tilwani"),
     ("Company", "Autoanyio"),
     ("Role", "AI Automation Expert & Full-Stack Software Developer"),
     ("Prev", "Custom Portfolio Websites & Cafe Operations Software"),
     ("Stack", "n8n, Cursor, Antigravity, Claude Code, ElevenLabs, Supabase, Airtable, Python, JS"),
     ("Highlights", "Built full cafe POS/ledger dashboard, AI voice & chat agents, "
                    "and automated business workflows"),
-    ("GitHub", "github.com/prashant-dev83"),
+    ("GitHub", "github.com/ri-autoanyio"),
 ]
 
 # sized so that at README widths (ascii 370 / card 490) both panels are the same height

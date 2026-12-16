@@ -1,6 +1,6 @@
 # Yext Post Scheduling · n8n
 
-**Category:** n8n · **Built by:** [Autoany](mailto:hello@autoany.io) · **Profile:** [prashant-dev83](https://github.com/prashant-dev83)
+**Category:** n8n · **Built by:** [Autoany](mailto:hello@autoany.io) · **Profile:** [ri-autoanyio](https://github.com/ri-autoanyio)
 
 Two n8n workflows turn **one Google Sheet row** into a scheduled **Google Business Profile + Facebook** post in Yext.
 
@@ -39,4 +39,4 @@ Built for ops and marketing teams that already plan casino promos in a spreadshe
 
 Contact **Autoany** · [hello@autoany.io](mailto:hello@autoany.io)
 
-← [Back to profile](https://github.com/prashant-dev83)
+← [Back to profile](https://github.com/ri-autoanyio)

@@ -3,45 +3,45 @@
      .github/workflows/update-profile-art.yml from public contribution data. -->
 <div align="center">
 
-<code>prashant@github ~ $ ./contributions.sh</code>
+<code>ri@github ~ $ ./contributions.sh</code>
 
-<img src="./contrib-heatmap.svg" width="860" alt="Prashant's GitHub contribution graph, refreshed daily" />
+<img src="./contrib-heatmap.svg" width="860" alt="Rishi's GitHub contribution graph, refreshed daily" />
 
-<code>prashant@github ~ $ whoami</code>
+<code>ri@github ~ $ whoami</code>
 
 <table>
   <tr>
-    <td valign="top"><img src="./prashant-ascii.svg" width="370" alt="ASCII-art portrait of Prashant Tilwani" /></td>
-    <td valign="top"><img src="./info-card.svg" width="490" alt="Prashant Tilwani: AI Automation Expert and Full-Stack Software Developer at Autoanyio. Stack: n8n, Cursor, Antigravity, Claude Code, ElevenLabs, Supabase, Airtable, Python, JS." /></td>
+    <td valign="top"><img src="./prashant-ascii.svg" width="370" alt="ASCII-art portrait of Rishi Tilwani" /></td>
+    <td valign="top"><img src="./info-card.svg" width="490" alt="Rishi Tilwani: AI Automation Expert and Full-Stack Software Developer at Autoanyio. Stack: n8n, Cursor, Antigravity, Claude Code, ElevenLabs, Supabase, Airtable, Python, JS." /></td>
   </tr>
 </table>
 
 <br>
 
-<code>prashant@github ~ $ ls ./categories</code>
+<code>ri@github ~ $ ls ./categories</code>
 
 ### n8n
 
-<a href="https://prashant-dev83.github.io/prashant-dev83/n8n/">
+<a href="https://ri-autoanyio.github.io/ri-autoanyio/n8n/">
   <img src="./n8n-showcase.webp" width="860" alt="n8n category showcase — click for complete Yext workflow project details" />
 </a>
 
 <p>
   <b>n8n</b> · Agents · workflows · ops<br>
-  <a href="https://prashant-dev83.github.io/prashant-dev83/n8n/"><sub>See complete project details →</sub></a>
+  <a href="https://ri-autoanyio.github.io/ri-autoanyio/n8n/"><sub>See complete project details →</sub></a>
 </p>
 
 <br>
 
 ### Web Portfolio
 
-<a href="https://prashant-dev83.github.io/prashant-dev83/web-portfolio/">
+<a href="https://ri-autoanyio.github.io/ri-autoanyio/web-portfolio/">
   <img src="./web-portfolio-proof.webp" width="860" alt="Web Portfolio category showcase — Proof: Haris Portfolio 1.0 — click for both films" />
 </a>
 
 <p>
   <b>Web Portfolio</b> · Sites · case films · contact funnels<br>
-  <a href="https://prashant-dev83.github.io/prashant-dev83/web-portfolio/"><sub>See complete project details →</sub></a>
+  <a href="https://ri-autoanyio.github.io/ri-autoanyio/web-portfolio/"><sub>See complete project details →</sub></a>
 </p>
 
 </div>

@@ -16,7 +16,7 @@ import os
 HERE = os.path.dirname(os.path.abspath(__file__))
 IN_PATH = os.path.join(HERE, "..", "data", "contributions.json")
 OUT_PATH = os.path.join(HERE, "..", "contrib-heatmap.svg")
-PROMPT = "prashant@github"
+PROMPT = "ri@github"
 
 # GitHub's own five intensity levels (data-level 0-4), empty -> brightest.
 PALETTE = ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"]

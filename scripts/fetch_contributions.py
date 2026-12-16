@@ -11,7 +11,7 @@ exits non-zero and the previous committed SVG stays in place.
 
 Run daily by .github/workflows/update-profile-art.yml.
 
-    GH_PROFILE_USER=prashant-dev83 python scripts/fetch_contributions.py
+    GH_PROFILE_USER=ri-autoanyio python scripts/fetch_contributions.py
 """
 import datetime
 import json
@@ -22,7 +22,7 @@ import sys
 import requests
 from bs4 import BeautifulSoup
 
-USERNAME = os.environ.get("GH_PROFILE_USER", "prashant-dev83")
+USERNAME = os.environ.get("GH_PROFILE_USER", "ri-autoanyio")
 if not re.fullmatch(r"[A-Za-z0-9-]{1,39}", USERNAME):
     sys.exit(f"invalid GitHub username: {USERNAME!r}")
 

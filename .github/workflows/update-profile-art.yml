@@ -29,7 +29,7 @@ jobs:
     permissions:
       contents: write
     env:
-      GH_PROFILE_USER: prashant-dev83
+      GH_PROFILE_USER: ri-autoanyio
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
