@@ -5,14 +5,14 @@
 
 <code>ri@github ~ $ ./contributions.sh</code>
 
-<img src="./contrib-heatmap.svg" width="860" alt="Rishi's GitHub contribution graph, refreshed daily" />
+<img src="./contrib-heatmap.svg" width="860" alt="RI's GitHub contribution graph, refreshed daily" />
 
 <code>ri@github ~ $ whoami</code>
 
 <table>
   <tr>
-    <td valign="top"><img src="./prashant-ascii.svg" width="370" alt="ASCII-art portrait of Rishi Tilwani" /></td>
-    <td valign="top"><img src="./info-card.svg" width="490" alt="Rishi Tilwani: AI Automation Expert and Full-Stack Software Developer at Autoanyio. Stack: n8n, Cursor, Antigravity, Claude Code, ElevenLabs, Supabase, Airtable, Python, JS." /></td>
+    <td valign="top"><img src="./prashant-ascii.svg" width="370" alt="ASCII-art portrait of RI Tilwani" /></td>
+    <td valign="top"><img src="./info-card.svg" width="490" alt="RI Tilwani: AI Automation Expert and Full-Stack Software Developer at Autoanyio. Stack: n8n, Cursor, Antigravity, Claude Code, ElevenLabs, Supabase, Airtable, Python, JS." /></td>
   </tr>
 </table>
 

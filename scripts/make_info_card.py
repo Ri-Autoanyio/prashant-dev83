@@ -18,7 +18,7 @@ OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "..", "info-card.
 
 PROMPT = "ri@github"
 INFO = [
-    ("Name", "Rishi Tilwani"),
+    ("Name", "RI Tilwani"),
     ("Company", "Autoanyio"),
     ("Role", "AI Automation Expert & Full-Stack Software Developer"),
     ("Prev", "Custom Portfolio Websites & Cafe Operations Software"),
